@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": ".NET: Kør DotnetStarter",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/src/DotnetStarter/bin/Debug/net8.0/DotnetStarter.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/src/DotnetStarter",
+            "console": "integratedTerminal",
+            "stopAtEntry": false
+        }
+    ]
+}
